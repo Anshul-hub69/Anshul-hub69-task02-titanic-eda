@@ -4,14 +4,16 @@ This repository contains my submission for **Task 02** of the internship at **Sk
 
 ---
 
-## 📁 Dataset
+## 📁 Dataset:
+
 
 - **Source:** [Kaggle - Titanic: Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic/data)
 - **File Used:** `train.csv`
 
 ---
 
-## 🔧 Tools Used
+## 🔧 Tools Used:
+
 
 - Python 🐍
 - Google Colab / Jupyter Notebook
@@ -34,7 +36,7 @@ This repository contains my submission for **Task 02** of the internship at **Sk
 
 ## 📊 Key Visualizations
 
-- **Survival Count**
+- Survival Count
 - **Survival by Gender**
 - **Survival by Passenger Class**
 - **Age Distribution**
